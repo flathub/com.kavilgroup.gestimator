@@ -25,10 +25,8 @@
                 }
             },
             "build-commands": [
-                "pip3 install --no-index --find-links=python-packages --prefix=${FLATPAK_DEST} --no-build-isolation python-packages/*"
-            ],
-            "cleanup": [
-                "/bin"
+                "pip3 install --no-index --find-links=python-packages --prefix=${FLATPAK_DEST} --ignore-installed --no-build-isolation python-packages/*",
+                "printf '<p>Bundled PDF check</p>' | \"${FLATPAK_DEST}/bin/weasyprint\" - renderer-smoke.pdf"
             ],
             "sources": [
                 "python-sources.json"
@@ -71,8 +69,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/manuvarkey/GEstimator.git",
-                    "tag": "v3.1.1",
-                    "commit": "b53177d28ec38ca27c988eefb38b07a408b0c6a2",
+                    "tag": "v3.2.1",
+                    "commit": "b658e6d41a95e04d8ab4f388324890371717e164",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
