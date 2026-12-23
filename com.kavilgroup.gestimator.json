@@ -69,8 +69,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/manuvarkey/GEstimator.git",
-                    "tag": "v3.2.2",
-                    "commit": "505d7dfedb9f3fddb68114f14cdceb8636003963",
+                    "tag": "v3.3.0",
+                    "commit": "db78e93b7fca37c345b42f89e2ca82437b782cea",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
